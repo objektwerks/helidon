@@ -10,7 +10,7 @@ organization := "objektwerks"
 version := dockerAppVersion
 scalaVersion := "3.10.1"
 libraryDependencies ++= {
-  val helidonVersion = "27.0.0"
+  val helidonVersion = "27.0.1"
   val jsoniterVersion = "2.43.0"
   Seq(
     "io.helidon.webserver" % "helidon-webserver" % helidonVersion,
