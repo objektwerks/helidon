@@ -11,7 +11,7 @@ version := dockerAppVersion
 scalaVersion := "3.10.1"
 libraryDependencies ++= {
   val helidonVersion = "27.0.2"
-  val jsoniterVersion = "2.43.0"
+  val jsoniterVersion = "2.44.0"
   Seq(
     "io.helidon.webserver" % "helidon-webserver" % helidonVersion,
     "io.helidon.webclient" % "helidon-webclient" % helidonVersion,
